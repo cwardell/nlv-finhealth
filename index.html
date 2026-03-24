@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Well-Being Journey Map — NextLadder Ventures</title>
+<style>
+:root {
+  --nlv-white: #FFF8EF;
+  --nlv-black: #190501;
+  --nlv-grey: #D4C8BF;
+  --nlv-brown: #6E2B21;
+  --nlv-violet: #C2A0F1;
+  --nlv-blue: #85DEFF;
+  --nlv-green: #BDE998;
+  --nlv-orange: #FFA560;
+  --nlv-yellow: #FFE284;
+  --nlv-font-body: "Roobert", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --nlv-font-mono: "Roobert Mono", "JetBrains Mono", "Fira Code", monospace;
+  --nlv-font-display: "ABC Daily Slab", "Courier New", monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--nlv-font-body);background:var(--nlv-white);color:var(--nlv-black);padding:2rem;max-width:900px;margin:0 auto}
+.branding{font-family:var(--nlv-font-mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--nlv-brown);margin-bottom:6px}
+h1{font-family:var(--nlv-font-display);font-size:28px;font-weight:400;color:var(--nlv-black);margin-bottom:4px}
+.subtitle{font-size:14px;color:#888;margin-bottom:6px}
+.desc{font-size:13px;color:#777;line-height:1.6;margin-bottom:20px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.li{display:flex;align-items:center;gap:6px;font-size:12px;color:#777}
+.ld{width:10px;height:10px;border-radius:3px}
+.layer{background:#f5f0e8;border-radius:12px;padding:16px 18px;margin-bottom:12px;border:1px solid var(--nlv-grey)}
+.layer-label{font-family:var(--nlv-font-mono);font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:#999;margin-bottom:10px;font-weight:400}
+.grid{display:grid;gap:10px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:700px){.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
+.j{background:var(--nlv-white);border:1px solid var(--nlv-grey);border-radius:8px;padding:12px 14px;cursor:pointer;transition:border-color .2s,transform .15s,box-shadow .2s}
+.j:hover{border-color:var(--nlv-brown);transform:translateY(-1px);box-shadow:0 2px 8px rgba(25,5,1,0.08)}
+.j.sel{border-color:var(--nlv-brown);border-width:2px;box-shadow:0 2px 12px rgba(110,43,33,0.15)}
+.jn{font-family:var(--nlv-font-mono);font-size:11px;color:#aaa;margin-bottom:3px}
+.jt{font-size:14px;font-weight:600;color:var(--nlv-black);line-height:1.3;margin-bottom:4px}
+.ji{font-size:12px;color:#888;line-height:1.3}
+.ji b{color:var(--nlv-black);font-weight:600}
+.sub{margin:6px 0 0 12px;padding:7px 10px;border-left:2px solid var(--nlv-violet);background:#f5f0e8;border-radius:0 6px 6px 0;font-size:11px;color:#888;line-height:1.3}
+.tag{display:inline-block;font-size:10px;padding:2px 8px;border-radius:6px;margin-right:4px;margin-top:4px;font-weight:500}
+.t-f{background:#e8f5e0;color:#3b6d11}
+.t-s{background:#fff3dc;color:#854f0b}
+.det{margin-top:12px;background:#f5f0e8;border-radius:12px;padding:18px 20px;border:1px solid var(--nlv-grey);display:none}
+.det.show{display:block}
+.dt{font-size:17px;font-weight:600;color:var(--nlv-black);margin-bottom:10px}
+.ds{font-family:var(--nlv-font-mono);font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--nlv-brown);margin:12px 0 5px}
+.dd{font-size:13px;color:#555;line-height:1.7}
+.dl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.dc{font-size:11px;padding:4px 10px;background:var(--nlv-white);border:1px solid var(--nlv-grey);border-radius:6px;color:#777}
+.pt{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin-top:8px;font-size:13px}
+.pt-h{font-weight:600;color:var(--nlv-black)}
+.pt-d{color:#666;line-height:1.5}
+.nb{margin-top:14px;padding:12px 14px;border:1px dashed var(--nlv-grey);border-radius:8px;font-size:12px;color:#999;line-height:1.6}
+.nb b{color:#777}
+.footer{margin-top:20px;padding-top:12px;border-top:1px solid var(--nlv-grey);font-family:var(--nlv-font-mono);font-size:10px;color:#bbb;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="branding">NextLadder Ventures — Economic Mobility Journey Framework</div>
+<h1>Financial well-being journeys</h1>
+<p class="subtitle">Eight navigation pathways for financial stability, inclusion, debt management, and asset building</p>
+<p class="desc">Click any journey to explore its triggering event, navigation challenges, evidence base, population impact, and cross-domain connections. Journeys 1–2 form the foundational layer; Journeys 3–8 are core journeys with two shared across the career progression domain.</p>
+
+<div class="legend">
+<div class="li"><div class="ld" style="background:#e8f5e0"></div>Foundational</div>
+<div class="li"><div class="ld" style="background:#fff3dc"></div>Shared with career progression</div>
+</div>
+
+<div class="layer">
+<div class="layer-label">Foundational layer — prevents cascading failures into all other journeys</div>
+<div class="grid g2">
+<div class="j" onclick="tog(0)" id="j0"><div class="jn">Journey 1</div><div class="jt">Building an emergency financial cushion</div><div class="ji"><b>Foundational</b> · Income volatility, shock absorption</div><span class="tag t-f">Foundational</span></div>
+<div class="j" onclick="tog(1)" id="j1"><div class="jn">Journey 2</div><div class="jt">Reducing the cost of financial participation</div><div class="ji"><b>$455B</b> annual cost · 17% of income for vulnerable HHs</div><span class="tag t-f">Foundational</span></div>
+</div></div>
+
+<div class="layer-label" style="margin:14px 0 8px">Core financial well-being journeys</div>
+<div class="grid g3">
+<div class="j" onclick="tog(2)" id="j2"><div class="jn">Journey 3</div><div class="jt">Breaking into and navigating the financial system</div><div class="ji"><b>8%</b> mean impact · Financial inclusion</div></div>
+<div class="j" onclick="tog(3)" id="j3"><div class="jn">Journey 4</div><div class="jt">Managing and resolving consumer debt</div><div class="ji"><b>5%</b> mean (student) · Medical, credit, fines</div><div class="sub">Sub: Student debt · Sub: Medical debt</div></div>
+<div class="j" onclick="tog(4)" id="j4"><div class="jn">Journey 5</div><div class="jt">Navigating capital access for business launch and growth</div><div class="ji"><b>15%</b> mean impact · 4–40% range</div></div>
+</div>
+<div class="grid g3" style="margin-top:10px">
+<div class="j" onclick="tog(5)" id="j5"><div class="jn">Journey 6</div><div class="jt">Claiming tax credits and filing-season benefits</div><div class="ji"><b>6%</b> mean · EITC up to ~$7,400</div></div>
+<div class="j" onclick="tog(6)" id="j6"><div class="jn">Journey 7</div><div class="jt">Navigating the benefits cliff during income transitions</div><div class="ji"><b>Benefits × career progression</b></div><span class="tag t-s">Shared with career progression</span></div>
+<div class="j" onclick="tog(7)" id="j7"><div class="jn">Journey 8</div><div class="jt">Understanding and maximizing employer benefits</div><div class="ji"><b>7%</b> mean · 2–13% range</div><span class="tag t-s">Shared with career progression</span></div>
+</div>
+
+<div class="det" id="det"></div>
+
+<div class="nb"><b>Design decision — savings and wealth-building:</b> We considered and chose not to include a separate savings and wealth-building journey. Aspen FSP's Essential Wealth framework makes a compelling case that wealth-building is a critical need, but for NLV's focus population and triggering-event framework, it is better understood as an outcome of successfully navigating the other journeys. This should be revisited as Essential Wealth metrics are developed.</div>
+
+<div class="footer">
+<span>Source: Mobility Experiences Research (Camber Collective, 2024) | Financial Health Network (2025) | Aspen Institute FSP (2018–2025)</span>
+<span>Draft — March 2026</span>
+</div>
+
+<script>
+const D=[
+{t:"Building an emergency financial cushion",
+tr:"Financial shock (medical bill, car repair, unexpected expense) with no buffer; or recognition that operating without savings is unsustainable.",
+nq:"Can we help someone build even a small savings cushion and access emergency savings tools — before the next shock pushes them into predatory borrowing?",
+nc:"The navigation challenge is paradoxical: the people who most need savings are least able to create them. Income barely covers expenses, leaving nothing to save. Public benefits asset limits (SSI's $2,000 cap) actively punish accumulation. Most savings tools require a bank account many don't have. Employer-based emergency savings accounts (SECURE 2.0) are expanding but reach only W2 workers — excluding gig workers, the self-employed, and the unemployed. Even when tools exist, behavioral barriers (present bias, irregular income timing) and structural barriers (no automatic payroll deduction for gig workers) prevent uptake.",
+ev:"Aspen FSP: short-term stability is prerequisite for all financial progress. Urban Institute: &lt;$2,000 liquid assets = lower hardship. Bottom 30% of wealth distribution own no assets beyond cash and vehicles. FHN 2025: ~3/4 of Americans not Financially Healthy.",
+pop:[["Single parents","Most acute — no second earner, childcare at 35% of income, zero surplus to save."],["People with disabilities","SSI $2,000 asset limit actively punishes savings."],["Disconnected young adults","Zero family safety net at $19K — savings is abstract when income doesn't cover basics."],["Near-threshold families","Earn too much for emergency programs, too little to build a buffer."],["Immigrants","May have informal savings networks but lack access to formal emergency savings tools."]],
+cx:["J2: No buffer = predatory borrowing entry","J4: Shock without cushion = new debt","J3: Savings tools require bank access","Career J1: Job loss without cushion = immediate crisis"]},
+
+{t:"Reducing the cost of financial participation",
+tr:"Entrapment in high-cost products (payday loans, high-interest auto, rent-to-own); or chronic disproportionate fee/interest burden from mainstream products.",
+nq:"Can we help someone identify lower-cost alternatives, escape debt traps, and reduce the share of income lost to financial services fees and interest?",
+nc:"The navigation challenge operates at two levels. At the product level, comparing true costs requires literacy the system doesn't provide — APR disclosures are designed for compliance, not comprehension. At the structural level, lower-cost alternatives (credit unions, CDFIs, fintech tools) are often invisible to those who need them most. Only 20% of assessed checking accounts meet half of FinHealth Standards, meaning even 'mainstream' products aren't reliably safe. Escaping existing predatory products requires navigation of refinancing, consolidation, and negotiation — all requiring financial literacy and time that the products themselves erode.",
+ev:"FHN 2025: $455B annual fees/interest. Financially Vulnerable spent 17% of income vs. 1% for Healthy. Black HHs 2x, Latine 1.5x more than white. Subprime: 14% of income vs. 2% for prime.",
+pop:[["Black households","Spend 2x more on interest/fees than white HHs."],["Latine households","Spend 1.5x more. Language barriers make fee disclosures opaque."],["Single parents","Time pressure makes quick-access but high-cost products appealing."],["Disconnected young adults","No credit history = subprime from first interaction."],["Rural populations","No nearby providers, pushing toward online products with less transparency."]],
+cx:["J3: Wrong entry point locks into extractive products","J4: High fees compound into unmanageable debt","J1: Fees drain potential savings","J5: Predatory lending as capital substitute"]},
+
+{t:"Breaking into and navigating the financial system",
+tr:"Life event revealing cost of financial exclusion (renting, direct deposit, benefits receipt); or need to evaluate digital financial tools (BNPL, earned wage access, fintech).",
+nq:"Can we help someone enter the financial system, build credit, and make informed decisions about mainstream and digital financial products?",
+nc:"Entry barriers are layered: documentation requirements excluding immigrants and homeless individuals; minimum balance fees penalizing low balances; geographic absence of branches in low-income communities; and deep distrust rooted in historical experience with redlining and discriminatory lending. Beyond entry, the challenge expands to evaluating rapidly proliferating digital tools that vary enormously in quality and cost. For LMI households, the wrong digital product can be as extractive as the alternative financial system it claims to replace.",
+ev:"8% mean impact (7–8% range). 13% of Black individuals unbanked vs. 3% white. 17% of families earning &lt;$25K unbanked vs. &lt;1% earning &gt;$50K.",
+pop:[["Immigrants","Most acute — documentation barriers, language barriers, fear of visibility with immigration authorities."],["Disconnected young adults","No one has modeled financial system participation. No parent to co-sign or guide."],["People with disabilities","Must navigate banking while avoiding SSI asset limits."],["Single parents","Often banked but underbanked — use check-cashing due to overdraft fears."],["Black Americans","Distrust justified by history of redlining and discriminatory practices."]],
+cx:["J1: Savings tools require bank access","J2: Unbanked pay more for basic services","J4: Credit building prevents predatory terms","Community: Housing applications require banking history"]},
+
+{t:"Managing and resolving consumer debt",
+tr:"Debt accumulation from student borrowing, medical expenses, credit card balances, auto loans, government fines/fees. Three entry points: borrowing decision (student), debt shock (medical/fines), gradual accumulation (credit/auto).",
+nq:"Can we help someone understand what they owe, prioritize repayment, navigate rights, avoid predatory refinancing, and resolve debt before it spirals?",
+nc:"Navigation challenges share common features across debt types: opacity (people often don't know full scope of what they owe), complexity (9+ federal student loan repayment plans; indecipherable medical billing), rights ignorance (collector limits, charity care, statutes of limitations), and predatory refinancing (consolidation that increases total cost while reducing monthly payments). The student debt sub-journey adds borrowing decisions entangled with educational investment years before repayment. The medical debt sub-journey adds involuntary entry and the deterrent effect where fear of debt prevents care-seeking.",
+ev:"Student: 5% mean (0–20%); &gt;$10K = 20% less likely to graduate; 60% of Black for-profit students defaulted by 2016. Medical: 1 in 4 under 65. Aspen EPIC: 7 consumer debt problems. FHN: $455B annual fees/interest.",
+pop:[["Disconnected young adults","Student debt: may borrow for programs unlikely to complete — debt without credential is worst outcome."],["Near-threshold families","Medical debt: Robert's diabetes on high-deductible plan is textbook entry."],["Black students","60% default at for-profits reflects race, income, and predatory institutional targeting."],["Single parents","Credit card debt bridging income gaps; children's healthcare creates medical debt."],["People with disabilities","Government fines/fees; medical debt from coverage gaps."]],
+cx:["CJ: Court fines/fees are consumer debt","J2: High-interest products compound debt","J1: No buffer = debt entry point","Health: Medical debt deters future care-seeking"]},
+
+{t:"Navigating capital access for business launch and growth",
+tr:"Decision to start or grow a business — driven by ambition, necessity, or economic independence.",
+nq:"Can we help someone access appropriate capital and avoid predatory alternatives so that lack of funding doesn't kill a viable venture?",
+nc:"The capital landscape is fragmented across microloans, CDFIs, SBA programs, grants, angel investors, and crowdfunding — no single portal aggregates them. First-time LMI entrepreneurs often don't know options exist, lack required documentation (business plans, projections, collateral), and may not understand terms. Self-suppression is acute: 16% of minority firms don't apply due to fear of rejection. When mainstream capital is inaccessible, the path leads to predatory alternatives that can destroy the business they're meant to build.",
+ev:"15% mean impact (4–40%, 8 studies). Black entrepreneurs: 47% approval rate. Women: lower amounts, higher rates. Minority firms 16% more likely not to apply. Self-employed Black/Hispanic men earn up to 30% more than wage peers.",
+pop:[["Black entrepreneurs","47% approval rate. Lack of intergenerational wealth is fundamental barrier."],["Women entrepreneurs","Lower loan amounts, higher interest rates. Ask for less financing."],["Immigrants","Thin credit files, language barriers, unfamiliarity with U.S. business formation."],["People with disabilities","SSI $2,000 asset limit directly prevents business capitalization."],["Disconnected young adults","Lack intergenerational wealth — success concentrated at top despite capability at bottom."]],
+cx:["Career: Entrepreneurship as pathway out of low-wage cycling","J3: Banking/credit needed for business accounts","J2: Predatory lending as capital substitute","J1: Business failure without safety net is devastating"]},
+
+{t:"Claiming tax credits and filing-season benefits",
+tr:"Tax season arrival; or life change creating new eligibility (new child, income change, self-employment).",
+nq:"Can we help someone identify and claim all the tax credits they're entitled to — particularly EITC (~$7,400 max) and CTC ($2,000/child)?",
+nc:"VITA sites provide free preparation but have limited capacity — hours-long waits, geographically sparse in rural areas, scarce bilingual volunteers. Commercial preparers charge $300–$500, eroding the benefit, and some bundle predatory refund products. Self-filing requires software literacy and comfort with complex rules — EITC for self-employed/gig workers is particularly confusing. The fundamental problem is discovery: many eligible individuals don't know the credits exist or that they qualify.",
+ev:"6% mean impact (public benefits). ~20% of eligible EITC recipients don't claim. EITC for single parent with two children can exceed $6,000 plus $4,000 CTC.",
+pop:[["Single parents","Most to gain — $6,000+ EITC plus $4,000 CTC. Maria explicitly unaware of eligibility."],["Immigrants","Amara & Kofi unfamiliar with CTC. Language barriers; fear filing creates immigration risk."],["Disconnected young adults","May not file at all — Destiny likely doesn't know she's EITC-eligible."],["Near-threshold families","May claim but commercial preparer fees erode benefit."],["Rural populations","Nearest VITA site may be an hour away. Limited broadband."]],
+cx:["J7: Income from credits can affect benefits eligibility","J3: Need bank account for direct deposit of refund","Benefits access: Filing is discovery moment for other programs","Career: EITC is largest cash supplement for working poor"]},
+
+{t:"Navigating the benefits cliff during income transitions",
+tr:"Wage increase, new job, promotion, or income change triggering phase-outs of SNAP, Medicaid, childcare subsidies, housing assistance.",
+nq:"Can we help someone manage income transitions without experiencing a net financial loss from simultaneous loss of multiple supports?",
+nc:"The cliff is not a single event but a cascading series — different programs have different thresholds and don't coordinate. A $2/hour raise might trigger SNAP reduction at one threshold, childcare subsidy loss at another, and Medicaid ineligibility at a third, over months. No existing tool models these cascading effects simultaneously. Caseworkers know their own program but rarely understand cross-program interactions. Workers make decisions with massive financial consequences based on incomplete information — and the rational choice is often to refuse a raise.",
+ev:"Aspen FSP on 'mobility blockers': income/asset rules make full resource use impossible without risking benefits. SSI $2,000 asset limit blocks savings, business ownership, and retirement plans.",
+pop:[["Single parents","Most punishing — raise from $28K to $33K could cost thousands in lost benefits."],["People with disabilities","Most embedded — SSI limits, Medicaid thresholds, SSDI trial work create labyrinth."],["Immigrants","Cliff compounded by public charge fears."],["Near-threshold families","Already off most benefits — 'too much for programs, too little for stability.'"],["Disconnected young adults","Cliffs when aging out of extended Medicaid or foster care benefits."]],
+cx:["Career J2: Cliff deters wage pursuit, reinforcing low-wage trap","Career J7: Employer benefits must offset lost public benefits","Benefits access: Cliff affects every enrolled program simultaneously","J8: Understanding employer benefits critical during transition"]},
+
+{t:"Understanding and maximizing employer benefits",
+tr:"New employment, open enrollment, qualifying life event (marriage, birth, illness). Also: gig-to-W2 transition creating first-time benefits access.",
+nq:"Can we help someone understand the full financial value of their benefits package and make informed enrollment decisions?",
+nc:"Open enrollment materials are complex, jargon-heavy, and designed for experienced workforces. For first-time benefits recipients — formerly incarcerated, immigrants from informal work, young adults aging out of Medicaid — the decisions are bewildering. Health plan choice alone involves premiums, deductibles, copays, networks, and out-of-pocket maximums. Add retirement matching (free money left on table), FSA/HSA advantages, life insurance, disability, and tuition reimbursement, and the value gap between optimal and suboptimal enrollment can exceed $5,000–$10,000 annually. 42% of employees with access don't feel informed — for NLV's population the gap is almost certainly wider.",
+ev:"7% mean impact (2–13%, 3 studies). Some accept 20% lower salary for health benefits. FHN: 28% of employers offer financial wellness; 74% say it's important; 42% with access don't feel informed.",
+pop:[["Immigrants","Most acute — language barriers, unfamiliarity with U.S. benefits, fear of consequences."],["Disconnected young adults","First benefits-eligible job = no model for evaluating options."],["Near-threshold families","Robert from manufacturing (union) to retail (minimal); Linda's benefits may be underoptimized."],["Single parents","Time-squeeze: enrollment once/year, complex materials, deciding alone."],["People with disabilities","Must evaluate how employer benefits interact with SSDI, Medicare/Medicaid."]],
+cx:["Career J7: Shared journey — career version emphasizes rights/protections","J7: Employer benefits must offset lost public benefits","J1: Employer ESAs under SECURE 2.0 for cushion-building","Health: Insurance enrollment is benefits decision with earnings implications"]}
+];
+
+let sel=-1;
+function tog(i){
+const d=document.getElementById('det');
+document.querySelectorAll('.j').forEach((el,idx)=>el.classList.toggle('sel',idx===(sel===i?-1:i)));
+if(sel===i){sel=-1;d.classList.remove('show');return;}
+sel=i;const j=D[i];
+let h=`<div class="dt">Journey ${i+1}: ${j.t}</div>`;
+h+=`<div class="ds">Triggering event</div><div class="dd">${j.tr}</div>`;
+h+=`<div class="ds">Core navigation question</div><div class="dd">${j.nq}</div>`;
+h+=`<div class="ds">Navigation challenges</div><div class="dd">${j.nc}</div>`;
+h+=`<div class="ds">Evidence base</div><div class="dd">${j.ev}</div>`;
+h+=`<div class="ds">Population impact</div><div class="pt">`;
+j.pop.forEach(p=>{h+=`<div class="pt-h">${p[0]}</div><div class="pt-d">${p[1]}</div>`;});
+h+=`</div><div class="ds">Cross-domain connections</div><div class="dl">`;
+j.cx.forEach(c=>{h+=`<div class="dc">${c}</div>`;});
+h+=`</div>`;
+d.innerHTML=h;d.classList.add('show');
+d.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body>
+</html>
